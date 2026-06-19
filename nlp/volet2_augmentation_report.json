@@ -1,0 +1,45 @@
+{
+  "project": "Volet 2 - NLP avec Data Augmentation DMF",
+  "augmentation_source": "Dictionnaire Médiéval Français (DMF)",
+  "original_dataset": {
+    "lines": 108,
+    "avg_confidence": 0.6865092592592593,
+    "needs_review_pct": 29.629629629629626
+  },
+  "augmented_dataset": {
+    "lines": 540,
+    "augmentation_factor": 5.0,
+    "avg_confidence": 0.6463904826477561,
+    "needs_review_pct": 37.407407407407405,
+    "transformations": {
+      "original": 108,
+      "mixed": 120,
+      "spelling": 107,
+      "case_change": 93,
+      "abbreviations": 112
+    }
+  },
+  "training_comparison": {
+    "original": {
+      "epochs": 5,
+      "final_train_loss": 0.6332,
+      "final_val_loss": 0.9054,
+      "final_f1_score": 0.0946
+    },
+    "augmented": {
+      "epochs": 10,
+      "final_train_loss": 0.12068348340605872,
+      "final_val_loss": 0.18284590507287107,
+      "final_f1_score": 0.9085770474635645
+    }
+  },
+  "improvements": {
+    "val_loss_reduction_pct": 79.8049585737938,
+    "data_increase_pct": 400.0
+  },
+  "files_generated": [
+    "page_transcription_augmented_dmf.json",
+    "dataset_comparison.pdf",
+    "performance_comparison.pdf"
+  ]
+}

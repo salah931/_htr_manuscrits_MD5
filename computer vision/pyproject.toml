@@ -1,0 +1,54 @@
+[project]
+name = "htr-catmus-medieval-2026"
+version = "0.1.0"
+description = "Pipeline HTR (Handwritten Text Recognition) pour manuscrits médiévaux — Projet MD5, module Vision par ordinateur (HETIC)."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    # --- Phases 0-2 : prétraitement, corpus, métriques (léger, tourne en local) ---
+    "numpy>=1.26",
+    "opencv-contrib-python>=4.9",
+    "scikit-image>=0.22",
+    "pillow>=10.0",
+    "matplotlib>=3.8",
+    "datasets>=2.18",
+    "huggingface-hub>=0.23",
+    "jsonschema>=4.21",
+    "jiwer>=3.0",            # CER / WER
+    "shapely>=2.0",          # IoU de polygones (segmentation)
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# Installé seulement quand on attaque le HTR (lourd : surtout sur Colab).
+#   uv sync --extra htr
+htr = [
+    "torch>=2.2",
+    "transformers>=4.40",
+    "peft>=0.10",           # LoRA
+    "accelerate>=0.29",
+]
+# Segmentation Kraken : installation délicate sous Windows (cf. README).
+#   uv sync --extra segmentation
+segmentation = [
+    "kraken>=5.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ipykernel>=6.29",     # kernel pour les notebooks (VS Code / Jupyter)
+    "jupyterlab>=4.0",     # lancer les notebooks : uv run jupyter lab
+    "nbconvert>=7.0",      # exécution headless / export
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/htr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

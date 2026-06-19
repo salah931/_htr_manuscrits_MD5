@@ -1,0 +1,400 @@
+[
+  {
+    "line_id": "line_52",
+    "original_text": "De lrent auoir nomiele role",
+    "normalized_text": "De lrent auoir nomiele role",
+    "tokens": [
+      "De",
+      "lrent",
+      "auoir",
+      "nomiele",
+      "role"
+    ],
+    "entities": [
+      {
+        "text": "De lrent",
+        "type": "LOCATION",
+        "start": 0,
+        "end": 8
+      }
+    ],
+    "n_entities": 1,
+    "confidence": 0.577,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.8771037633289326
+  },
+  {
+    "line_id": "line_21",
+    "original_text": "O n lart d amors est toute ẽclose",
+    "normalized_text": "O n lart d amors est toute ẽclose",
+    "tokens": [
+      "O",
+      "n",
+      "lart",
+      "d",
+      "amors",
+      "est",
+      "toute",
+      "ẽclose"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.862,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.7851132219135165
+  },
+  {
+    "line_id": "line_2",
+    "original_text": "u bintisme au de monange",
+    "normalized_text": "u bintisme au de monange",
+    "tokens": [
+      "u",
+      "bintisme",
+      "au",
+      "de",
+      "monange"
+    ],
+    "entities": [
+      {
+        "text": "au de monange",
+        "type": "PERSON",
+        "start": 11,
+        "end": 24
+      },
+      {
+        "text": "de monange",
+        "type": "LOCATION",
+        "start": 14,
+        "end": 24
+      }
+    ],
+    "n_entities": 2,
+    "confidence": 0.806,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.7988155963828762
+  },
+  {
+    "line_id": "line_23",
+    "original_text": "n acincte hiesz bõne i ucunie",
+    "normalized_text": "n acincte hiesz bõne i ucunie",
+    "tokens": [
+      "n",
+      "acincte",
+      "hiesz",
+      "bõne",
+      "i",
+      "ucunie"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.763,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.9239588234024313
+  },
+  {
+    "line_id": "line_87",
+    "original_text": "e",
+    "normalized_text": "e",
+    "tokens": [
+      "e"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.37,
+    "needs_review": true,
+    "predicted_pos_tags": [
+      "NOUN"
+    ],
+    "model_confidence": 0.6248626203692604
+  },
+  {
+    "line_id": "line_98",
+    "original_text": "i",
+    "normalized_text": "i",
+    "tokens": [
+      "i"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.806,
+    "needs_review": true,
+    "predicted_pos_tags": [
+      "NOUN"
+    ],
+    "model_confidence": 0.6304952548955393
+  },
+  {
+    "line_id": "line_74",
+    "original_text": "le tẽps duis i fainu",
+    "normalized_text": "le tẽps duis i fainu",
+    "tokens": [
+      "le",
+      "tẽps",
+      "duis",
+      "i",
+      "fainu"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.69,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.607076439104114
+  },
+  {
+    "line_id": "line_86",
+    "original_text": "i",
+    "normalized_text": "i",
+    "tokens": [
+      "i"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.245,
+    "needs_review": true,
+    "predicted_pos_tags": [
+      "NOUN"
+    ],
+    "model_confidence": 0.8914169459417782
+  },
+  {
+    "line_id": "line_82",
+    "original_text": "estre gaus ⁊ anioreus",
+    "normalized_text": "estre gaus ⁊ anioreus",
+    "tokens": [
+      "estre",
+      "gaus",
+      "⁊",
+      "anioreus"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.89,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.8723548628324476
+  },
+  {
+    "line_id": "line_20",
+    "original_text": "est leromans de la rose",
+    "normalized_text": "est leromans de la rose",
+    "tokens": [
+      "est",
+      "leromans",
+      "de",
+      "la",
+      "rose"
+    ],
+    "entities": [
+      {
+        "text": "leromans de la",
+        "type": "PERSON",
+        "start": 4,
+        "end": 18
+      },
+      {
+        "text": "de la",
+        "type": "LOCATION",
+        "start": 13,
+        "end": 18
+      }
+    ],
+    "n_entities": 2,
+    "confidence": 0.736,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.9045042518863866
+  },
+  {
+    "line_id": "line_60",
+    "original_text": "ii",
+    "normalized_text": "ii",
+    "tokens": [
+      "ii"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.799,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN"
+    ],
+    "model_confidence": 0.9425164197814674
+  },
+  {
+    "line_id": "line_71",
+    "original_text": "gesuoir latir mier seprise",
+    "normalized_text": "gesuoir latir mier seprise",
+    "tokens": [
+      "gesuoir",
+      "latir",
+      "mier",
+      "seprise"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.785,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.8797054974758531
+  },
+  {
+    "line_id": "line_14",
+    "original_text": "or uor cuers plus fere esgrier",
+    "normalized_text": "or uor cuers plus fere esgrier",
+    "tokens": [
+      "or",
+      "uor",
+      "cuers",
+      "plus",
+      "fere",
+      "esgrier"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.812,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.7615177767885262
+  },
+  {
+    "line_id": "line_92",
+    "original_text": "55",
+    "normalized_text": "55",
+    "tokens": [
+      "55"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.251,
+    "needs_review": true,
+    "predicted_pos_tags": [
+      "NOUN"
+    ],
+    "model_confidence": 0.8731852117002594
+  },
+  {
+    "line_id": "line_51",
+    "original_text": "ors deuient li tir sigolr",
+    "normalized_text": "ors deuient le tir sigolr",
+    "tokens": [
+      "ors",
+      "deuient",
+      "le",
+      "tir",
+      "sigolr"
+    ],
+    "entities": [],
+    "n_entities": 0,
+    "confidence": 0.818,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.6413960490541266
+  },
+  {
+    "line_id": "line_102",
+    "original_text": "ors ti ar uue an gine e du gẽt",
+    "normalized_text": "ors ti ar uue an gine e du gẽt",
+    "tokens": [
+      "ors",
+      "ti",
+      "ar",
+      "uue",
+      "an",
+      "gine",
+      "e",
+      "du",
+      "gẽt"
+    ],
+    "entities": [
+      {
+        "text": "du ge",
+        "type": "LOCATION",
+        "start": 24,
+        "end": 29
+      }
+    ],
+    "n_entities": 1,
+    "confidence": 0.688,
+    "needs_review": false,
+    "predicted_pos_tags": [
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN",
+      "NOUN"
+    ],
+    "model_confidence": 0.8239723574646333
+  }
+]

@@ -1,0 +1,21 @@
+# Environnements
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Données lourdes et modèles (versionnés par hash/DVC, pas commitées brutes)
+data/raw/
+data/interim/
+data/processed/
+models/
+*.keras
+*.pt
+*.pth
+*.mlmodel
+*.safetensors
+
+# Sorties locales
+logs/
+*.log

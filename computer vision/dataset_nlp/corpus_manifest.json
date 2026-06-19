@@ -1,0 +1,28 @@
+{
+  "columns_hashed": [
+    "text",
+    "shelfmark",
+    "hand",
+    "language",
+    "century",
+    "script_type"
+  ],
+  "sha256_full": "dcde3331fd7da751e30c77842c57fbac2a238ecf033fc210d9e382f5d84b0e2e",
+  "splits": {
+    "test": {
+      "n_rows": 4135,
+      "n_shelfmarks": 12,
+      "sha256": "5806e673860cc1263496e5a6b5bb2b3ef8b0c79062b4466bf9bfc3407dc8974b"
+    },
+    "train": {
+      "n_rows": 49201,
+      "n_shelfmarks": 65,
+      "sha256": "6d9a0f48f7641fea2e028b0d47082f8415540878a1ef2e74fe42c1d28e941c66"
+    },
+    "validation": {
+      "n_rows": 2712,
+      "n_shelfmarks": 9,
+      "sha256": "4500cb6178d1ac9c427981f8bf9943eb35a190d0127bcbffac0b782f469147de"
+    }
+  }
+}

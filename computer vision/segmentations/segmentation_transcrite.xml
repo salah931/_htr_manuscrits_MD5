@@ -1,0 +1,769 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15">
+  <Metadata>
+    <Creator>htr-catmus-medieval</Creator>
+    <Created>2026-01-01T00:00:00</Created>
+    <LastChange>2026-01-01T00:00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="Le_Roman_de_la_Rose_[...]Guillaume_de_btv1b6000369q_8.jpeg" imageWidth="1024" imageHeight="1468">
+    <TextRegion id="region_0">
+      <Coords points="0,0 1024,0 1024,1468 0,1468" />
+      <TextLine id="line_0">
+        <Coords points="253,266 252,265 245,265 245,282 245,296 259,294 259,282 259,271 253,266" />
+        <Baseline points="245,282 259,282" />
+        <TextEquiv>
+          <Unicode>x</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_1">
+        <Coords points="247,307 247,313 259,312 259,307 258,288 247,290 247,307" />
+        <Baseline points="247,307 259,307" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_2">
+        <Coords points="520,183 519,182 478,182 471,183 463,183 455,183 447,183 438,184 430,184 422,184 414,185 406,185 398,185 390,185 381,185 373,185 365,185 357,185 349,186 341,186 332,186 324,187 316,187 308,187 300,187 292,188 283,188 284,203 284,209 391,214 392,214 393,214 394,214 394,213 399,208 429,208 441,214 442,214 443,214 523,207 523,200 521,183 520,183" />
+        <Baseline points="284,203 523,200" />
+        <TextEquiv>
+          <Unicode>u bintisme au de monange</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_3">
+        <Coords points="287,230 287,245 527,243 527,229 525,211 286,211 287,230" />
+        <Baseline points="287,230 527,229" />
+        <TextEquiv>
+          <Unicode>A ceps quiors prent le puage</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_4">
+        <Coords points="275,257 275,272 367,268 530,272 531,255 528,238 274,241 275,257" />
+        <Baseline points="275,257 531,255" />
+        <TextEquiv>
+          <Unicode>es iennes geur concluer mestore</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_5">
+        <Coords points="272,282 272,291 484,295 486,281 483,262 271,265 272,282" />
+        <Baseline points="272,282 486,281" />
+        <TextEquiv>
+          <Unicode>ne munt si dõ ie souloie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_6">
+        <Coords points="272,307 272,316 298,321 299,322 411,322 411,321 412,321 412,321 417,317 456,321 457,321 477,316 477,307 477,292 401,286 400,286 399,286 389,291 315,287 314,287 272,291 272,307" />
+        <Baseline points="272,307 477,307" />
+        <TextEquiv>
+          <Unicode>me dormoie ml̃t form̃t</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_7">
+        <Coords points="274,334 274,346 423,339 480,344 481,344 482,344 495,338 495,331 492,309 469,313 416,310 415,310 414,310 413,310 408,314 363,311 362,311 274,316 274,334" />
+        <Baseline points="274,334 495,331" />
+        <TextEquiv>
+          <Unicode>ubi .i. souge en mõ dormãt</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_8">
+        <Coords points="240,358 240,372 508,370 508,357 506,343 420,337 419,337 418,337 417,337 409,342 290,338 289,338 263,343 252,338 252,338 251,338 250,338 239,341 240,358" />
+        <Baseline points="240,358 508,357" />
+        <TextEquiv>
+          <Unicode>.e . mlt fu biaur. i mlt̾ me plot</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_9">
+        <Coords points="240,384 240,397 279,393 286,398 287,398 288,398 288,398 416,397 417,397 434,392 504,397 505,381 502,367 239,368 240,384" />
+        <Baseline points="240,384 505,381" />
+        <TextEquiv>
+          <Unicode>O i en ce souge une nens uot</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_10">
+        <Coords points="239,408 239,419 470,420 471,408 471,393 239,390 239,408" />
+        <Baseline points="239,408 471,408" />
+        <TextEquiv>
+          <Unicode>dr trestout auenu ne sort</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_11">
+        <Coords points="247,432 247,446 253,446 253,432 253,410 247,409 247,432" />
+        <Baseline points="247,432 253,432" />
+        <TextEquiv>
+          <Unicode>35</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_12">
+        <Coords points="270,432 270,445 458,446 459,432 458,415 270,415 270,432" />
+        <Baseline points="270,432 459,432" />
+        <TextEquiv>
+          <Unicode>i cõ li son qes deuisoit</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_13">
+        <Coords points="242,457 242,467 264,467 270,472 270,472 271,472 272,473 448,473 448,472 449,472 470,466 470,457 470,440 242,440 242,457" />
+        <Baseline points="242,457 470,457" />
+        <TextEquiv>
+          <Unicode>Si uuil ce conge nmaier</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_14">
+        <Coords points="269,483 269,496 516,492 516,481 514,464 268,466 269,483" />
+        <Baseline points="269,483 516,481" />
+        <TextEquiv>
+          <Unicode>or uor cuers plus fere esgrier</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_15">
+        <Coords points="239,508 239,516 268,516 273,520 273,521 274,521 274,521 275,521 275,521 276,521 277,521 277,520 281,516 291,521 292,521 292,521 315,516 363,521 363,521 500,520 500,506 499,487 364,487 363,487 363,487 348,491 327,487 326,487 325,487 309,491 279,487 278,487 277,487 276,487 276,488 272,492 239,492 239,508" />
+        <Baseline points="239,508 500,506" />
+        <TextEquiv>
+          <Unicode>D mor leme pere ⁊ ⁊ mande</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_16">
+        <Coords points="238,532 239,546 261,539 304,539 310,544 310,544 311,544 312,544 313,544 314,544 319,539 339,545 340,545 341,545 341,545 366,539 384,544 385,544 385,544 495,543 496,530 493,513 237,515 238,532" />
+        <Baseline points="238,532 496,530" />
+        <TextEquiv>
+          <Unicode>Oe mis ne mule demaíde</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_17">
+        <Coords points="238,558 238,565 257,570 258,557 256,539 237,539 238,558" />
+        <Baseline points="238,558 258,557" />
+        <TextEquiv>
+          <Unicode>s</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_18">
+        <Coords points="264,557 264,565 503,565 504,555 501,539 263,540 264,557" />
+        <Baseline points="264,557 504,555" />
+        <TextEquiv>
+          <Unicode>ult i e uul que cist rõmans</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_19">
+        <Coords points="235,580 235,591 487,588 487,579 485,562 234,563 235,580" />
+        <Baseline points="235,580 487,579" />
+        <TextEquiv>
+          <Unicode>s oit opeler que ie ꝯmans</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_20">
+        <Coords points="239,603 238,612 244,616 245,616 246,616 247,616 273,612 288,616 289,616 290,616 403,613 409,617 410,617 411,617 412,618 486,618 487,605 485,585 239,587 239,603" />
+        <Baseline points="239,603 487,605" />
+        <TextEquiv>
+          <Unicode>est leromans de la rose</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_21">
+        <Coords points="235,628 234,638 511,641 513,630 513,607 467,607 466,607 465,607 465,607 465,608 458,614 392,614 385,609 384,609 383,609 382,609 365,612 350,608 350,608 349,608 259,612 235,608 235,628" />
+        <Baseline points="235,628 513,630" />
+        <TextEquiv>
+          <Unicode>O n lart d amors est toute ẽclose</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_22">
+        <Coords points="239,658 239,667 249,666 249,658 248,632 239,634 239,658" />
+        <Baseline points="239,658 249,658" />
+        <TextEquiv>
+          <Unicode>.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_23">
+        <Coords points="268,656 268,666 507,667 509,654 507,636 267,635 268,656" />
+        <Baseline points="268,656 509,654" />
+        <TextEquiv>
+          <Unicode>n acincte hiesz bõne i ucunie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_24">
+        <Coords points="239,680 239,693 507,693 507,680 507,663 239,663 239,680" />
+        <Baseline points="239,680 507,680" />
+        <TextEquiv>
+          <Unicode>Et donist donnaigne le recueue</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_25">
+        <Coords points="238,707 238,714 254,714 254,707 253,684 238,685 238,707" />
+        <Baseline points="238,707 254,707" />
+        <TextEquiv>
+          <Unicode>ce</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_26">
+        <Coords points="231,826 230,835 252,835 252,828 252,813 232,813 231,826" />
+        <Baseline points="231,826 252,828" />
+        <TextEquiv>
+          <Unicode>.ii</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_27">
+        <Coords points="236,856 236,871 246,871 246,856 245,837 236,839 236,856" />
+        <Baseline points="236,856 246,856" />
+        <TextEquiv>
+          <Unicode>e</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_28">
+        <Coords points="234,883 234,889 255,888 255,882 254,867 243,863 242,863 241,863 240,863 233,866 234,883" />
+        <Baseline points="234,883 255,882" />
+        <TextEquiv>
+          <Unicode>e</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_29">
+        <Coords points="234,906 234,923 258,919 258,906 257,892 234,893 234,906" />
+        <Baseline points="234,906 258,906" />
+        <TextEquiv>
+          <Unicode>0.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_30">
+        <Coords points="233,932 233,948 258,948 258,932 256,914 232,918 233,932" />
+        <Baseline points="233,932 258,932" />
+        <TextEquiv>
+          <Unicode>ii</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_31">
+        <Coords points="238,959 238,965 243,966 243,959 243,941 238,941 238,959" />
+        <Baseline points="238,959 243,959" />
+        <TextEquiv>
+          <Unicode>.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_32">
+        <Coords points="266,707 266,714 281,719 282,719 283,719 367,718 367,718 368,718 368,717 369,717 372,713 473,716 474,704 472,687 421,681 420,681 419,681 418,681 409,687 349,683 348,683 347,683 329,688 318,683 317,683 316,683 265,689 266,707" />
+        <Baseline points="266,707 474,704" />
+        <TextEquiv>
+          <Unicode>est celle qͥ laune adepris</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_33">
+        <Coords points="269,729 269,737 488,740 489,728 487,711 268,712 269,729" />
+        <Baseline points="269,729 489,728" />
+        <TextEquiv>
+          <Unicode>tunt est digne del tre a nice</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_34">
+        <Coords points="270,753 270,762 297,767 298,767 318,763 335,767 336,767 336,767 382,763 394,767 395,767 396,768 484,768 484,753 484,738 270,737 270,753" />
+        <Baseline points="270,753 484,753" />
+        <TextEquiv>
+          <Unicode>uel doit estre rose clamee</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_35">
+        <Coords points="282,778 282,791 505,793 505,778 505,762 282,759 282,778" />
+        <Baseline points="282,778 505,778" />
+        <TextEquiv>
+          <Unicode>nus nurent qͥii estoit mars</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_36">
+        <Coords points="285,803 285,818 496,816 496,803 496,787 285,787 285,803" />
+        <Baseline points="285,803 496,803" />
+        <TextEquiv>
+          <Unicode>Il a bien u. aus ⁊ u. mars</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_37">
+        <Coords points="270,827 270,842 486,842 487,830 487,811 270,811 270,827" />
+        <Baseline points="270,827 487,830" />
+        <TextEquiv>
+          <Unicode>el mois demai ie sonioie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_38">
+        <Coords points="267,855 267,871 510,871 510,855 510,838 267,838 267,855" />
+        <Baseline points="267,855 510,855" />
+        <TextEquiv>
+          <Unicode>l teps amoreus plani de roie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_39">
+        <Coords points="264,883 264,897 500,893 500,881 499,864 263,864 264,883" />
+        <Baseline points="264,883 500,881" />
+        <TextEquiv>
+          <Unicode>l tops q̃ toute nens ses gͥme</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_40">
+        <Coords points="267,907 267,920 473,917 473,907 472,890 267,890 267,907" />
+        <Baseline points="267,907 473,907" />
+        <TextEquiv>
+          <Unicode>il ma buisson ne haie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_41">
+        <Coords points="265,932 265,945 489,942 490,933 489,914 265,914 265,932" />
+        <Baseline points="265,932 490,933" />
+        <TextEquiv>
+          <Unicode>en man parer ne se uoille</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_42">
+        <Coords points="267,959 267,972 492,971 493,957 491,939 266,941 267,959" />
+        <Baseline points="267,959 493,957" />
+        <TextEquiv>
+          <Unicode>counter de nouuele foille</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_43">
+        <Coords points="234,985 234,999 496,998 497,982 496,967 418,963 417,963 388,968 233,968 234,985" />
+        <Baseline points="234,985 497,982" />
+        <TextEquiv>
+          <Unicode>L i lois recucinuet loz u̾ dure</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_44">
+        <Coords points="233,1009 232,1019 289,1019 295,1024 296,1024 297,1024 381,1025 381,1025 382,1025 383,1025 383,1024 388,1020 402,1020 407,1025 408,1025 409,1025 410,1025 501,1025 502,1011 501,994 233,992 233,1009" />
+        <Baseline points="233,1009 502,1011" />
+        <TextEquiv>
+          <Unicode>Ou cont set tout cõ lꝰmer dure</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_45">
+        <Coords points="235,1038 236,1087 245,1084 245,1038 244,1018 235,1019 235,1038" />
+        <Baseline points="235,1038 245,1038" />
+        <TextEquiv>
+          <Unicode>.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_46">
+        <Coords points="266,1038 266,1049 490,1050 491,1038 491,1020 266,1020 266,1038" />
+        <Baseline points="266,1038 491,1038" />
+        <TextEquiv>
+          <Unicode>atre meismes sorgueille</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_47">
+        <Coords points="264,1063 264,1082 295,1078 332,1082 333,1082 334,1082 349,1077 398,1082 399,1082 400,1082 401,1082 412,1074 486,1078 487,1063 487,1047 264,1047 264,1063" />
+        <Baseline points="264,1063 487,1063" />
+        <TextEquiv>
+          <Unicode>or la rousee q̃ la nureille</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_48">
+        <Coords points="634,181 626,181 624,181 610,185 610,203 610,211 657,211 663,216 663,216 664,216 664,216 690,218 691,218 815,214 815,203 815,186 678,180 678,180 677,180 676,180 667,185 638,181 634,181" />
+        <Baseline points="610,203 815,203" />
+        <TextEquiv>
+          <Unicode>St oublie la pouirete</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_49">
+        <Coords points="611,228 610,235 665,243 666,243 826,240 827,231 827,213 611,213 611,228" />
+        <Baseline points="611,228 827,231" />
+        <TextEquiv>
+          <Unicode>O u ele atout lꝑuer este</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_50">
+        <Coords points="612,256 614,269 625,269 625,255 620,234 609,237 612,256" />
+        <Baseline points="612,256 625,255" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_51">
+        <Coords points="639,256 639,271 848,271 848,256 848,240 639,240 639,256" />
+        <Baseline points="639,256 848,256" />
+        <TextEquiv>
+          <Unicode>ors deuient li tir sigolr</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_52">
+        <Coords points="608,282 608,294 624,299 625,299 625,300 789,300 789,299 789,299 790,299 795,295 863,299 864,282 863,265 608,266 608,282" />
+        <Baseline points="608,282 864,282" />
+        <TextEquiv>
+          <Unicode>De lrent auoir nomiele role</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_53">
+        <Coords points="611,310 612,321 622,321 621,309 616,288 607,289 611,310" />
+        <Baseline points="611,310 621,309" />
+        <TextEquiv>
+          <Unicode>ss</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_54">
+        <Coords points="610,332 609,340 630,339 631,334 631,317 610,317 610,332" />
+        <Baseline points="610,332 631,334" />
+        <TextEquiv>
+          <Unicode>u</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_55">
+        <Coords points="607,359 607,372 627,372 627,358 625,341 606,338 607,359" />
+        <Baseline points="607,359 627,358" />
+        <TextEquiv>
+          <Unicode>d</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_56">
+        <Coords points="611,384 611,397 625,395 625,384 625,368 611,367 611,384" />
+        <Baseline points="611,384 625,384" />
+        <TextEquiv>
+          <Unicode>12</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_57">
+        <Coords points="611,530 611,539 619,539 619,530 618,513 611,513 611,530" />
+        <Baseline points="611,530 619,530" />
+        <TextEquiv>
+          <Unicode>s</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_58">
+        <Coords points="610,557 611,568 621,568 620,556 615,536 607,539 610,557" />
+        <Baseline points="610,557 620,556" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_59">
+        <Coords points="607,579 607,592 626,593 627,579 627,566 607,566 607,579" />
+        <Baseline points="607,579 627,579" />
+        <TextEquiv>
+          <Unicode>0</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_60">
+        <Coords points="608,605 608,617 626,618 627,605 627,588 608,588 608,605" />
+        <Baseline points="608,605 627,605" />
+        <TextEquiv>
+          <Unicode>ii</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_61">
+        <Coords points="610,629 610,638 622,642 624,629 624,611 610,611 610,629" />
+        <Baseline points="610,629 624,629" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_62">
+        <Coords points="627,655 627,638 609,632 608,655 609,667 627,660 627,655" />
+        <Baseline points="608,655 627,655" />
+        <TextEquiv>
+          <Unicode>d</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_63">
+        <Coords points="610,680 611,691 621,688 620,679 616,660 607,661 610,680" />
+        <Baseline points="610,680 620,679" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_64">
+        <Coords points="609,704 609,717 628,716 628,704 627,685 609,685 609,704" />
+        <Baseline points="609,704 628,704" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_65">
+        <Coords points="609,729 609,744 625,744 625,729 625,711 609,711 609,729" />
+        <Baseline points="609,729 625,729" />
+        <TextEquiv>
+          <Unicode>p</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_66">
+        <Coords points="638,309 639,325 656,320 692,324 693,324 742,318 784,323 784,323 834,320 834,308 833,292 650,289 649,289 648,289 638,293 638,309" />
+        <Baseline points="638,309 834,308" />
+        <TextEquiv>
+          <Unicode>i set si comte role faire</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_67">
+        <Coords points="638,334 638,349 814,349 815,336 813,318 638,318 638,334" />
+        <Baseline points="638,334 815,336" />
+        <TextEquiv>
+          <Unicode>te colors ua ⁊ pune</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_68">
+        <Coords points="856,336 825,336 824,336 824,336 823,336 814,344 763,344 756,338 755,338 754,338 753,338 753,338 740,343 662,340 661,340 639,344 640,360 640,371 858,372 859,358 857,338 856,336" />
+        <Baseline points="640,360 859,358" />
+        <TextEquiv>
+          <Unicode>erles de flors su des ⁊ ꝑses</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_69">
+        <Coords points="639,382 638,397 853,397 854,384 853,369 639,367 639,382" />
+        <Baseline points="639,382 854,384" />
+        <TextEquiv>
+          <Unicode>temantes colors dynises</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_70">
+        <Coords points="640,410 640,421 836,421 837,407 834,390 639,392 640,410" />
+        <Baseline points="640,410 837,407" />
+        <TextEquiv>
+          <Unicode>est laro le que ie deuise</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_71">
+        <Coords points="638,433 638,442 858,446 859,433 859,417 638,417 638,433" />
+        <Baseline points="638,433 859,433" />
+        <TextEquiv>
+          <Unicode>gesuoir latir mier seprise</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_72">
+        <Coords points="651,457 651,468 831,470 833,459 832,440 651,437 651,457" />
+        <Baseline points="651,457 833,459" />
+        <TextEquiv>
+          <Unicode>yourel qui ꝑescout teu</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_73">
+        <Coords points="650,481 649,495 839,497 841,484 841,467 650,462 650,481" />
+        <Baseline points="650,481 841,484" />
+        <TextEquiv>
+          <Unicode>Tant e il out lꝑuer en</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_74">
+        <Coords points="640,508 640,522 816,518 816,508 816,493 640,493 640,508" />
+        <Baseline points="640,508 816,508" />
+        <TextEquiv>
+          <Unicode>le tẽps duis i fainu</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_75">
+        <Coords points="866,509 865,508 812,508 811,508 811,508 810,508 810,509 800,517 638,514 638,531 637,545 874,546 876,533 872,513 866,509" />
+        <Baseline points="638,531 876,533" />
+        <TextEquiv>
+          <Unicode>ont en mier por le tep̃s senu</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_76">
+        <Coords points="639,557 638,567 879,571 881,558 880,542 639,540 639,557" />
+        <Baseline points="639,557 881,558" />
+        <TextEquiv>
+          <Unicode>ilier qͥl moustret en chantrit</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_77">
+        <Coords points="638,580 637,594 854,596 855,582 855,566 638,565 638,580" />
+        <Baseline points="638,580 855,582" />
+        <TextEquiv>
+          <Unicode>uie leur cuers a de ioie tant</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_78">
+        <Coords points="638,605 638,619 861,619 862,606 861,591 638,588 638,605" />
+        <Baseline points="638,605 862,606" />
+        <TextEquiv>
+          <Unicode>Nor estuet chautꝰ pur force</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_79">
+        <Coords points="638,629 638,641 847,645 849,631 848,615 638,614 638,629" />
+        <Baseline points="638,629 849,631" />
+        <TextEquiv>
+          <Unicode>eronsignol lores sestorce</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_80">
+        <Coords points="637,655 637,667 847,669 848,655 848,640 637,636 637,655" />
+        <Baseline points="637,655 848,655" />
+        <TextEquiv>
+          <Unicode>e chanter ⁊ defaire house</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_81">
+        <Coords points="639,679 638,690 718,696 718,696 867,694 868,681 867,662 639,662 639,679" />
+        <Baseline points="639,679 868,681" />
+        <TextEquiv>
+          <Unicode>ors sesliertue lors semrouse</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_82">
+        <Coords points="638,703 638,716 793,720 793,720 821,715 822,705 821,689 638,688 638,703" />
+        <Baseline points="638,703 822,705" />
+        <TextEquiv>
+          <Unicode>estre gaus ⁊ anioreus</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_83">
+        <Coords points="639,729 639,743 739,744 740,744 740,744 741,744 747,739 764,739 770,744 771,744 771,744 772,745 814,745 814,744 815,744 815,744 815,743 820,739 842,739 842,729 841,708 794,713 639,711 639,729" />
+        <Baseline points="639,729 842,729" />
+        <TextEquiv>
+          <Unicode>or le taps lel ⁊ doucereins</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_84">
+        <Coords points="607,753 606,764 868,764 869,756 868,739 783,739 743,734 742,734 701,738 654,734 653,734 607,737 607,753" />
+        <Baseline points="607,753 869,756" />
+        <TextEquiv>
+          <Unicode>M l̃t a dur auer qͥ ẽ may neulme</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_85">
+        <Coords points="607,778 607,784 626,784 627,779 627,763 608,760 607,778" />
+        <Baseline points="607,778 627,779" />
+        <TextEquiv>
+          <Unicode>u</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_86">
+        <Coords points="608,804 609,816 624,815 624,803 620,779 606,783 608,804" />
+        <Baseline points="608,804 624,803" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_87">
+        <Coords points="606,829 606,835 625,834 625,829 623,811 606,815 606,829" />
+        <Baseline points="606,829 625,829" />
+        <TextEquiv>
+          <Unicode>e</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_88">
+        <Coords points="637,778 636,787 856,795 858,781 857,764 637,760 637,778" />
+        <Baseline points="637,778 858,781" />
+        <TextEquiv>
+          <Unicode>uit il ot chaut sus lauũme</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_89">
+        <Coords points="637,804 636,815 887,818 889,806 889,790 637,787 637,804" />
+        <Baseline points="637,804 889,806" />
+        <TextEquiv>
+          <Unicode>s orsians les douz chans piteur</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_90">
+        <Coords points="636,829 635,842 837,845 839,831 838,814 636,812 636,829" />
+        <Baseline points="636,829 839,831" />
+        <TextEquiv>
+          <Unicode>n ꝑ celui temps deliteur</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_91">
+        <Coords points="602,854 602,869 856,872 858,857 858,841 602,840 602,854" />
+        <Baseline points="602,854 858,857" />
+        <TextEquiv>
+          <Unicode>O. toute nens du mer sestroie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_92">
+        <Coords points="603,882 603,895 625,894 625,882 625,864 603,864 603,882" />
+        <Baseline points="603,882 625,882" />
+        <TextEquiv>
+          <Unicode>55</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_93">
+        <Coords points="604,908 604,923 624,919 624,908 623,888 604,888 604,908" />
+        <Baseline points="604,908 624,908" />
+        <TextEquiv>
+          <Unicode>e</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_94">
+        <Coords points="637,881 636,894 678,892 684,896 685,896 686,896 828,897 828,897 868,893 869,884 869,867 637,865 637,881" />
+        <Baseline points="637,881 869,884" />
+        <TextEquiv>
+          <Unicode>oiarrone muit que iestoie</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_95">
+        <Coords points="637,908 637,919 869,921 871,907 868,888 636,892 637,908" />
+        <Baseline points="637,908 871,907" />
+        <TextEquiv>
+          <Unicode>e mert auis ẽ mon dormãt</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_96">
+        <Coords points="604,932 603,939 740,947 740,948 831,948 831,947 864,941 865,933 865,917 604,914 604,932" />
+        <Baseline points="604,932 865,933" />
+        <TextEquiv>
+          <Unicode>Pelestoit matui durement</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_97">
+        <Coords points="604,1011 604,1017 617,1016 617,1011 617,987 604,987 604,1011" />
+        <Baseline points="604,1011 617,1011" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_98">
+        <Coords points="611,1012 610,1011 602,1011 602,1039 602,1045 618,1044 618,1039 618,1012 612,1011 611,1012" />
+        <Baseline points="602,1039 618,1039" />
+        <TextEquiv>
+          <Unicode>i</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_99">
+        <Coords points="603,1065 603,1081 620,1080 620,1065 620,1048 603,1047 603,1065" />
+        <Baseline points="603,1065 620,1065" />
+        <TextEquiv>
+          <Unicode>1</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_100">
+        <Coords points="645,959 644,967 757,972 758,972 868,968 869,960 868,942 645,937 645,959" />
+        <Baseline points="645,959 869,960" />
+        <TextEquiv>
+          <Unicode>Enio lit tautost me leuoi</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_101">
+        <Coords points="904,982 898,968 664,964 663,964 642,968 642,986 642,1000 683,995 718,1001 718,1001 752,998 753,998 753,998 759,993 826,998 827,998 855,994 874,1003 875,1003 876,1004 905,1004 905,986 905,974 904,982" />
+        <Baseline points="642,986 905,986" />
+        <TextEquiv>
+          <Unicode>chancor moy i mes mais lauoi</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_102">
+        <Coords points="634,1010 633,1025 879,1026 881,1012 881,995 815,990 814,990 773,994 749,990 749,990 634,993 634,1010" />
+        <Baseline points="634,1010 881,1012" />
+        <TextEquiv>
+          <Unicode>ors ti ar uue an gine e du gẽt</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_103">
+        <Coords points="636,1039 636,1054 877,1052 877,1039 877,1021 636,1021 636,1039" />
+        <Baseline points="636,1039 877,1039" />
+        <TextEquiv>
+          <Unicode>ii a guillier magnot ⁊ gent</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_104">
+        <Coords points="633,1065 633,1079 680,1084 681,1084 682,1084 695,1079 744,1079 755,1084 756,1084 757,1084 758,1084 768,1079 772,1083 772,1084 773,1084 774,1084 775,1085 800,1085 800,1084 801,1084 815,1079 833,1084 834,1084 835,1084 836,1084 837,1084 842,1079 862,1079 862,1065 861,1047 633,1047 633,1065" />
+        <Baseline points="633,1065 862,1065" />
+        <TextEquiv>
+          <Unicode>ors pris la guille a en filer</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_105">
+        <Coords points="182,636 174,639 174,678 174,701 184,700 184,678 182,636 182,636" />
+        <Baseline points="174,678 184,678" />
+        <TextEquiv>
+          <Unicode>J</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_106">
+        <Coords points="450,1268 442,1268 434,1268 425,1268 425,1267 417,1267 409,1267 401,1267 393,1266 389,1266 381,1267 379,1266 376,1266 368,1265 360,1265 352,1265 347,1265 340,1267 328,1264 328,1264 319,1264 311,1264 303,1264 302,1264 297,1265 293,1264 287,1264 279,1263 270,1263 262,1263 260,1262 221,1265 221,1284 221,1302 251,1299 301,1304 301,1304 302,1304 313,1299 328,1304 328,1304 329,1304 359,1300 382,1304 383,1304 456,1298 456,1286 455,1273 450,1268" />
+        <Baseline points="221,1284 456,1286" />
+        <TextEquiv>
+          <Unicode>Celle per cui ie loy cuipers.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="line_107">
+        <Coords points="1010,1445 1002,1445 994,1445 986,1445 978,1445 970,1445 961,1445 953,1445 945,1445 937,1445 929,1445 921,1445 913,1445 904,1445 896,1445 888,1445 880,1445 872,1445 864,1445 855,1445 847,1445 839,1445 831,1445 823,1445 815,1445 806,1445 798,1445 790,1445 782,1445 774,1445 766,1445 758,1445 749,1445 741,1445 733,1445 725,1445 717,1445 709,1445 700,1445 692,1445 684,1445 676,1445 668,1445 660,1445 651,1445 643,1445 635,1445 627,1445 619,1445 611,1445 602,1445 594,1445 586,1445 578,1445 570,1445 562,1445 554,1445 545,1445 537,1445 529,1445 521,1445 513,1445 505,1445 496,1445 488,1445 480,1445 472,1445 464,1445 456,1445 447,1445 439,1445 431,1445 423,1445 415,1445 407,1445 398,1445 390,1445 382,1445 374,1445 366,1445 358,1445 350,1445 341,1445 333,1445 325,1445 317,1445 309,1445 301,1445 300,1441 292,1441 293,1455 293,1467 301,1467 309,1467 317,1467 325,1467 333,1467 341,1467 350,1467 358,1467 366,1467 374,1467 382,1467 390,1467 398,1467 407,1467 415,1467 423,1467 431,1467 439,1467 447,1467 456,1467 464,1467 472,1467 480,1467 488,1467 496,1467 505,1467 513,1467 521,1467 529,1467 537,1467 545,1467 554,1467 562,1467 570,1467 578,1467 586,1467 594,1467 602,1467 611,1467 619,1467 627,1467 635,1467 643,1467 651,1467 660,1467 668,1467 676,1467 684,1467 692,1467 700,1467 709,1467 717,1467 725,1467 733,1467 741,1467 749,1467 758,1467 766,1467 774,1467 782,1467 790,1467 798,1467 806,1467 815,1467 823,1467 831,1467 839,1467 847,1467 855,1467 864,1467 872,1467 880,1467 888,1467 896,1467 904,1467 913,1467 921,1467 929,1467 937,1467 945,1467 953,1467 961,1467 970,1467 978,1467 986,1467 994,1467 1002,1467 1010,1467 1019,1467 1019,1467 1020,1454 1018,1445 1010,1445" />
+        <Baseline points="293,1455 1020,1454" />
+        <TextEquiv>
+          <Unicode>Source gall cabinet fr / Biblictheque nationale de france. Departement des llanuarts. frangals 25526</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

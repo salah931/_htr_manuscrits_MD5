@@ -1,0 +1,50 @@
+{
+  "project": "Volet 2 - Entraînement NLP",
+  "stage": "Deuxième étape après ViT (Vision Transformer)",
+  "corpus": {
+    "total_lines": 108,
+    "total_tokens": 452,
+    "total_entities": 28,
+    "avg_tokens_per_line": 4.185185185185185,
+    "avg_entities_per_line": 0.25925925925925924
+  },
+  "data_split": {
+    "train": {
+      "size": 76,
+      "percentage": 70.37037037037037
+    },
+    "validation": {
+      "size": 16,
+      "percentage": 14.814814814814813
+    },
+    "test": {
+      "size": 16,
+      "percentage": 14.814814814814813
+    }
+  },
+  "training": {
+    "epochs": 5,
+    "final_train_loss": 0.6331772655018538,
+    "final_val_loss": 0.9054218415815447,
+    "final_f1_score": 0.0945781584184553
+  },
+  "ner_results": {
+    "total_entities": 28,
+    "entity_types": {
+      "PERSON": 8,
+      "LOCATION": 17,
+      "DATE": 3
+    }
+  },
+  "quality_metrics": {
+    "avg_confidence": 0.6865092592592593,
+    "lines_needing_review": 32,
+    "review_percentage": 29.629629629629626
+  },
+  "outputs": {
+    "nlp_predictions": "volet2_nlp_predictions.json",
+    "training_curves": "training_curves.pdf",
+    "ner_analysis": "ner_analysis.pdf",
+    "token_analysis": "token_analysis.pdf"
+  }
+}
